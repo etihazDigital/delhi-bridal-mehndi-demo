@@ -8,4 +8,10 @@ bridal-mehndi-palms.png
   Used: home feature and journal, portfolio selections
   Description: front-facing bridal mehndi palms with botanical patternwork, olive and cream styling.
 
-Both images are original AI-generated website artwork created for this demo. No Instagram content was copied or hot-linked.
+ADDITIONAL CLIENT-SUPPLIED REFERENCES
+
+mehndi-01.jfif through mehndi-10.jfif
+  Used: mobile hero, home image mosaic, portfolio album, and experience page.
+  Description: the supplied bridal mehndi references, renamed for dependable website file paths.
+
+All image files are saved locally in this assets folder; the website has no image hot-links.
